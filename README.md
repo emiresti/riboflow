@@ -1,6 +1,6 @@
 # RiboFlow v2.0
 
-[![Live Demo](https://img.shields.io/badge/▶_Live_Demo-emiresti.github.io/riboflow-2dd4bf?style=for-the-badge&labelColor=0b1022)](https://emiresti.github.io/riboflow/) [![CI](https://github.com/emiresti/riboflow/actions/workflows/ci.yml/badge.svg)](https://github.com/emiresti/riboflow/actions/workflows/ci.yml)
+[![Live Demo](https://img.shields.io/badge/▶_Live_Demo-emiresti.github.io/riboflow-2dd4bf?style=for-the-badge&labelColor=0b1022)](https://emiresti.github.io/riboflow/) [![CI](https://github.com/emiresti/riboflow/actions/workflows/ci.yml/badge.svg)](https://github.com/emiresti/riboflow/actions/workflows/ci.yml) [![Tests](https://img.shields.io/badge/unit%20tests-20%2F20%20passing-10b981.svg)](tests/test_riboflow.py)
 
 **Biophysical Ribosome Traffic ($\ell$-TASEP), Turner 5' mRNA Folding Thermodynamics, Exit-Tunnel Electrostatic Drag & Multi-Objective mRNA Vaccine / SynBio Designer**
 
@@ -8,6 +8,12 @@
 > Because real translation is governed simultaneously by **5' mRNA hairpin accessibility ($\Delta G_{\text{5'}}$)**, **steric ribosome traffic collisions (Disomes / No-Go Decay)**, **nascent-peptide positive charge inside the ribosomal exit tunnel**, and **co-translational folding pauses (`%MinMax`)**.
 
 **RiboFlow v2.0** unifies all four mechanisms in a **zero-dependency Python 3.10+ package, CLI, and live WebAssembly (Pyodide) browser laboratory**.
+
+<p align="center">
+  <a href="https://emiresti.github.io/riboflow/">
+    <img src="docs/preview.png" alt="RiboFlow v2.0 Live Ribosome Traffic l-TASEP & 5' mRNA Folding Studio" width="100%" />
+  </a>
+</p>
 
 ---
 
